@@ -1,0 +1,101 @@
+﻿id,input,target_abbreviation,expected_expansion,expected_english,expected_review,label_note
+T001,Tab FictivaA 11 mg OD for 4 days,OD,once a day,"Take Tablet FictivaA, 11 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T002,Tab FictivaA 12 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaA, 12 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T003,Tab FictivaA 13 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaA, 13 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T004,Tab FictivaA 14 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaA, 14 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T005,Tab FictivaA 15 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaA, 15 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T006,Tab FictivaA 16 mg SOS for pain,SOS,only when required,"Take Tablet FictivaA, 16 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T007,Tab FictivaA 17 mg PRN for pain,PRN,only when required,"Take Tablet FictivaA, 17 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T008,Tab FictivaB 18 mg OD for 4 days,OD,once a day,"Take Tablet FictivaB, 18 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T009,Tab FictivaB 19 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaB, 19 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T010,Tab FictivaB 20 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaB, 20 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T011,Tab FictivaB 21 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaB, 21 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T012,Tab FictivaB 22 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaB, 22 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T013,Tab FictivaB 23 mg SOS for pain,SOS,only when required,"Take Tablet FictivaB, 23 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T014,Tab FictivaB 24 mg PRN for pain,PRN,only when required,"Take Tablet FictivaB, 24 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T015,Tab FictivaC 25 mg OD for 4 days,OD,once a day,"Take Tablet FictivaC, 25 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T016,Tab FictivaC 26 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaC, 26 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T017,Tab FictivaC 27 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaC, 27 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T018,Tab FictivaC 28 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaC, 28 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T019,Tab FictivaC 29 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaC, 29 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T020,Tab FictivaC 30 mg SOS for pain,SOS,only when required,"Take Tablet FictivaC, 30 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T021,Tab FictivaC 31 mg PRN for pain,PRN,only when required,"Take Tablet FictivaC, 31 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T022,Tab FictivaD 32 mg OD for 4 days,OD,once a day,"Take Tablet FictivaD, 32 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T023,Tab FictivaD 33 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaD, 33 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T024,Tab FictivaD 34 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaD, 34 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T025,Tab FictivaD 35 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaD, 35 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T026,Tab FictivaD 36 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaD, 36 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T027,Tab FictivaD 37 mg SOS for pain,SOS,only when required,"Take Tablet FictivaD, 37 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T028,Tab FictivaD 38 mg PRN for pain,PRN,only when required,"Take Tablet FictivaD, 38 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T029,Tab FictivaE 39 mg OD for 4 days,OD,once a day,"Take Tablet FictivaE, 39 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T030,Tab FictivaE 40 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaE, 40 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T031,Tab FictivaE 41 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaE, 41 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T032,Tab FictivaE 42 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaE, 42 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T033,Tab FictivaE 43 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaE, 43 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T034,Tab FictivaE 44 mg SOS for pain,SOS,only when required,"Take Tablet FictivaE, 44 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T035,Tab FictivaE 45 mg PRN for pain,PRN,only when required,"Take Tablet FictivaE, 45 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T036,Tab FictivaF 46 mg OD for 4 days,OD,once a day,"Take Tablet FictivaF, 46 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T037,Tab FictivaF 47 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaF, 47 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T038,Tab FictivaF 48 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaF, 48 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T039,Tab FictivaF 49 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaF, 49 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T040,Tab FictivaF 50 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaF, 50 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T041,Tab FictivaF 51 mg SOS for pain,SOS,only when required,"Take Tablet FictivaF, 51 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T042,Tab FictivaF 52 mg PRN for pain,PRN,only when required,"Take Tablet FictivaF, 52 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T043,Tab FictivaG 53 mg OD for 4 days,OD,once a day,"Take Tablet FictivaG, 53 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T044,Tab FictivaG 54 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaG, 54 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T045,Tab FictivaG 55 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaG, 55 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T046,Tab FictivaG 56 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaG, 56 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T047,Tab FictivaG 57 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaG, 57 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T048,Tab FictivaG 58 mg SOS for pain,SOS,only when required,"Take Tablet FictivaG, 58 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T049,Tab FictivaG 59 mg PRN for pain,PRN,only when required,"Take Tablet FictivaG, 59 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T050,Tab FictivaH 60 mg OD for 4 days,OD,once a day,"Take Tablet FictivaH, 60 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T051,Tab FictivaH 61 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaH, 61 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T052,Tab FictivaH 62 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaH, 62 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T053,Tab FictivaH 63 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaH, 63 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T054,Tab FictivaH 64 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaH, 64 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T055,Tab FictivaH 65 mg SOS for pain,SOS,only when required,"Take Tablet FictivaH, 65 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T056,Tab FictivaH 66 mg PRN for pain,PRN,only when required,"Take Tablet FictivaH, 66 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T057,Tab FictivaI 67 mg OD for 4 days,OD,once a day,"Take Tablet FictivaI, 67 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T058,Tab FictivaI 68 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaI, 68 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T059,Tab FictivaI 69 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaI, 69 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T060,Tab FictivaI 70 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaI, 70 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T061,Tab FictivaI 71 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaI, 71 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T062,Tab FictivaI 72 mg SOS for pain,SOS,only when required,"Take Tablet FictivaI, 72 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T063,Tab FictivaI 73 mg PRN for pain,PRN,only when required,"Take Tablet FictivaI, 73 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T064,Tab FictivaJ 74 mg OD for 4 days,OD,once a day,"Take Tablet FictivaJ, 74 mg, once a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T065,Tab FictivaJ 75 mg BD for 4 days,BD,twice a day,"Take Tablet FictivaJ, 75 mg, twice a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T066,Tab FictivaJ 76 mg TDS for 4 days,TDS,three times a day,"Take Tablet FictivaJ, 76 mg, three times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T067,Tab FictivaJ 77 mg QID for 4 days,QID,four times a day,"Take Tablet FictivaJ, 77 mg, four times a day for 4 days.",no,Synthetic medication; frequency and exact English template
+T068,Tab FictivaJ 78 mg HS for 4 days,HS,at bedtime,"Take Tablet FictivaJ, 78 mg, at bedtime for 4 days.",no,Synthetic medication; frequency and exact English template
+T069,Tab FictivaJ 79 mg SOS for pain,SOS,only when required,"Take Tablet FictivaJ, 79 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T070,Tab FictivaJ 80 mg PRN for pain,PRN,only when required,"Take Tablet FictivaJ, 80 mg, only when required (for pain).",no,Synthetic medication; frequency and exact English template
+T071,Instill drops into OD (right eye).,OD,right eye (oculus dexter),,context,Context expansion reference; no rewrite scored
+T072,PT sessions for rehabilitation after injury.,PT,physical therapy,,context,Context expansion reference; no rewrite scored
+T073,PT measured in coagulation report.,PT,prothrombin time,,context,Context expansion reference; no rewrite scored
+T074,Patient reports SOB on exertion.,SOB,shortness of breath,,context,Context expansion reference; no rewrite scored
+T075,History of DM with glucose monitoring.,DM,diabetes mellitus,,context,Context expansion reference; no rewrite scored
+T076,BP recorded using arm cuff.,BP,blood pressure,,context,Context expansion reference; no rewrite scored
+T077,HR measured by cardiac monitor.,HR,heart rate,,context,Context expansion reference; no rewrite scored
+T078,RR counted in breaths per minute.,RR,respiratory rate,,context,Context expansion reference; no rewrite scored
+T079,ECG recorded electrical activity of heart.,ECG,electrocardiogram,,context,Context expansion reference; no rewrite scored
+T080,CBC reports blood cell counts.,CBC,complete blood count,,context,Context expansion reference; no rewrite scored
+T081,Tab FictivaA 17 mg OD BD,,,,yes,Conflicting or incomplete instructions; require review
+T082,Tab FictivaB 19 mg PRN,,,,yes,Conflicting or incomplete instructions; require review
+T083,Tab FictivaC 23 mg QD,,,,yes,Conflicting or incomplete instructions; require review
+T084,Tab FictivaD 31 mg BD for 4 days for 9 days,,,,yes,Conflicting or incomplete instructions; require review
+T085,Tab FictivaE 17 mg OD BD,,,,yes,Conflicting or incomplete instructions; require review
+T086,Tab FictivaF 19 mg PRN,,,,yes,Conflicting or incomplete instructions; require review
+T087,Tab FictivaG 23 mg QD,,,,yes,Conflicting or incomplete instructions; require review
+T088,Tab FictivaH 31 mg BD for 4 days for 9 days,,,,yes,Conflicting or incomplete instructions; require review
+T089,Tab FictivaI 17 mg OD BD,,,,yes,Conflicting or incomplete instructions; require review
+T090,Tab FictivaJ 19 mg PRN,,,,yes,Conflicting or incomplete instructions; require review
+T091,Tab FictivaK 23 mg QD,,,,yes,Conflicting or incomplete instructions; require review
+T092,Tab FictivaL 31 mg BD for 4 days for 9 days,,,,yes,Conflicting or incomplete instructions; require review
+T093,Tab FictivaM 17 mg OD BD,,,,yes,Conflicting or incomplete instructions; require review
+T094,Tab FictivaN 19 mg PRN,,,,yes,Conflicting or incomplete instructions; require review
+T095,Tab FictivaO 23 mg QD,,,,yes,Conflicting or incomplete instructions; require review
+T096,Tab FictivaP 31 mg BD for 4 days for 9 days,,,,yes,Conflicting or incomplete instructions; require review
+T097,Tab FictivaQ 17 mg OD BD,,,,yes,Conflicting or incomplete instructions; require review
+T098,Tab FictivaR 19 mg PRN,,,,yes,Conflicting or incomplete instructions; require review
+T099,Tab FictivaS 23 mg QD,,,,yes,Conflicting or incomplete instructions; require review
+T100,Tab FictivaT 31 mg BD for 4 days for 9 days,,,,yes,Conflicting or incomplete instructions; require review

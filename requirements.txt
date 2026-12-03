@@ -1,0 +1,17 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pydantic>=2
+cryptography>=42
+python-docx>=1.1
+pypdf>=4
+pypdfium2>=4          # renders scanned PDF pages for OCR
+pillow>=10
+onnxtr[cpu]>=0.6          # offline OCR engine; models: python scripts/fetch_ocr_models.py (once, online)
+pytesseract>=0.3.10       # optional 2nd OCR engine; needs the Tesseract program installed (see README)
+rapidocr-onnxruntime>=1.3   # last-resort OCR fallback (models bundled, weaker word spacing)
+opencv-python-headless>=4.8
+numpy
+pytest>=8
+httpx>=0.27
+# optional (offline NER): spacy + en_core_web_sm wheel downloaded beforehand

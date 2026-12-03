@@ -1,0 +1,105 @@
+{
+ "meta": {"version": "1.0.0", "translation_signoff": false,
+  "note": "Bengali/Hindi phrases are DRAFTS until a native-speaker clinician signs off. Set translation_signoff to true only after the checklist in docs/native_review_checklist.md is completed."},
+ "disclaimer": {
+  "en": "This tool only explains the written instructions. It does not give medical advice. Follow your doctor's guidance and ask your doctor or pharmacist if in doubt.",
+  "bn": "এই টুলটি শুধুমাত্র লিখিত নির্দেশনা ব্যাখ্যা করে। এটি চিকিৎসা পরামর্শ দেয় না। আপনার ডাক্তারের নির্দেশ মেনে চলুন এবং সন্দেহ হলে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞাসা করুন।",
+  "hi": "यह टूल केवल लिखे हुए निर्देशों को समझाता है। यह चिकित्सीय सलाह नहीं देता। अपने डॉक्टर के निर्देशों का पालन करें और संदेह होने पर अपने डॉक्टर या फार्मासिस्ट से पूछें।"},
+ "messages": {
+  "blocked": {
+   "en": "NEEDS HUMAN REVIEW - no simplified instruction is shown for this line.",
+   "bn": "মানব পর্যালোচনা প্রয়োজন - এই লাইনের জন্য সহজ নির্দেশ দেখানো হচ্ছে না।",
+   "hi": "मानव समीक्षा आवश्यक - इस पंक्ति के लिए सरल निर्देश नहीं दिखाया जा रहा है।"},
+  "ambiguous": {
+   "en": "'{sf}' can mean: {alts}.",
+   "bn": "'{sf}' এর অর্থ হতে পারে: {alts}।",
+   "hi": "'{sf}' का अर्थ हो सकता है: {alts}।"},
+  "or": {"en": " OR ", "bn": " অথবা ", "hi": " या "}
+ },
+ "verbs": {
+  "take":  {"en": "Take",  "bn": "গ্রহণ করুন",   "hi": "लें"},
+  "give":  {"en": "Give",  "bn": "দেওয়া হবে",   "hi": "दिया जाएगा"},
+  "apply": {"en": "Apply", "bn": "লাগান",        "hi": "लगाएं"},
+  "use":   {"en": "Use",   "bn": "ব্যবহার করুন", "hi": "इस्तेमाल करें"}
+ },
+ "forms": {
+  "TAB":  {"full": "Tablet",     "aliases": ["tab","tabs","tablet","tablets"], "verb": "take",  "countable": true,  "klass": "oral", "bn": "ট্যাবলেট", "hi": "गोली",   "count_bn": "টি", "count_hi": "गोली", "count_en": ["tablet","tablets"]},
+  "CAP":  {"full": "Capsule",    "aliases": ["cap","caps","capsule","capsules"], "verb": "take", "countable": true, "klass": "oral", "bn": "ক্যাপসুল", "hi": "कैप्सूल", "count_bn": "টি", "count_hi": "कैप्सूल", "count_en": ["capsule","capsules"]},
+  "INJ":  {"full": "Injection",  "aliases": ["inj","injection"], "verb": "give", "countable": false, "klass": "parenteral", "bn": "ইনজেকশন", "hi": "इंजेक्शन"},
+  "SYP":  {"full": "Syrup",      "aliases": ["syp","syr","syrup"], "verb": "take", "countable": false, "klass": "oral", "bn": "সিরাপ", "hi": "सिरप"},
+  "SUSP": {"full": "Suspension", "aliases": ["susp","suspension"], "verb": "take", "countable": false, "klass": "oral", "bn": "সাসপেনশন", "hi": "सस्पेंशन"},
+  "EYE_DROPS": {"full": "Eye Drops", "aliases": ["eye drops","eye drop"], "verb": "use", "countable": false, "klass": "eye", "bn": "চোখের ড্রপ", "hi": "आँखों की बूँदें"},
+  "EAR_DROPS": {"full": "Ear Drops", "aliases": ["ear drops","ear drop"], "verb": "use", "countable": false, "klass": "ear", "bn": "কানের ড্রপ", "hi": "कान की बूँदें"},
+  "DROPS": {"full": "Drops",      "aliases": ["drops","drop"], "verb": "use", "countable": false, "klass": "unspecified", "bn": "ড্রপ", "hi": "बूँदें"},
+  "OINT": {"full": "Ointment",   "aliases": ["oint","ointment"], "verb": "apply", "countable": false, "klass": "topical", "bn": "মলম", "hi": "मरहम"},
+  "CREAM":{"full": "Cream",      "aliases": ["cream"], "verb": "apply", "countable": false, "klass": "topical", "bn": "ক্রিম", "hi": "क्रीम"},
+  "GEL":  {"full": "Gel",        "aliases": ["gel"], "verb": "apply", "countable": false, "klass": "topical", "bn": "জেল", "hi": "जेल"}
+ },
+ "units": {
+  "MG":  {"aliases": ["mg"], "kind": "strength", "full": "milligram", "en": "mg", "bn": "মিলিগ্রাম", "hi": "मिलीग्राम"},
+  "MCG": {"aliases": ["mcg","µg","ug"], "kind": "strength", "full": "microgram", "en": "mcg", "bn": "মাইক্রোগ্রাম", "hi": "माइक्रोग्राम"},
+  "G":   {"aliases": ["g","gm","gms"], "kind": "strength", "full": "gram", "en": "g", "bn": "গ্রাম", "hi": "ग्राम"},
+  "ML":  {"aliases": ["ml"], "kind": "dose", "full": "millilitre", "en": "ml", "bn": "মিলিলিটার", "hi": "मिलीलीटर"},
+  "IU":  {"aliases": ["iu"], "kind": "dose", "full": "international unit", "en": "IU", "bn": "আইইউ (আন্তর্জাতিক একক)", "hi": "आईयू (अंतर्राष्ट्रीय इकाई)"},
+  "UNITS": {"aliases": ["unit","units"], "kind": "dose", "full": "unit", "en": "units", "bn": "ইউনিট", "hi": "यूनिट"},
+  "DROP_U": {"aliases": ["gtt","gtts"], "kind": "dose", "full": "drops (gutta)", "en": "drops", "bn": "ফোঁটা", "hi": "बूँद"}
+ },
+ "frequencies": {
+  "OD":  {"aliases": ["od","qd","once daily","once a day"], "ambiguous_aliases": ["od"], "error_prone_aliases": ["qd"],
+          "en": "once a day", "bn": "দিনে একবার করে", "hi": "दिन में एक बार",
+          "meanings": [{"en": "once a day", "bn": "দিনে একবার", "hi": "दिन में एक बार"},
+                       {"en": "right eye (oculus dexter)", "bn": "ডান চোখ", "hi": "दाईं आँख"}],
+          "context_rules": [{"if_form_in": ["TAB","CAP","SYP","SUSP","INJ"], "unless_words": ["eye","ophthalmic","ocular","right","left","ear","drops","drop"], "resolve": 0}]},
+  "BD":  {"aliases": ["bd","bid","twice daily","twice a day"], "en": "twice a day", "bn": "দিনে দুইবার করে", "hi": "दिन में दो बार"},
+  "TDS": {"aliases": ["tds","tid","thrice daily","three times a day","three times daily"], "en": "three times a day", "bn": "দিনে তিনবার করে", "hi": "दिन में तीन बार"},
+  "QID": {"aliases": ["qid","qds","four times a day","four times daily"], "en": "four times a day", "bn": "দিনে চারবার করে", "hi": "दिन में चार बार"},
+  "HS":  {"aliases": ["hs","at bedtime","bedtime"], "ambiguous_aliases": ["hs"],
+          "en": "at bedtime", "bn": "শোওয়ার সময় (রাতে ঘুমানোর আগে)", "hi": "सोते समय",
+          "meanings": [{"en": "at bedtime (hora somni)", "bn": "শোওয়ার সময়", "hi": "सोते समय"},
+                       {"en": "half strength", "bn": "অর্ধেক শক্তি", "hi": "आधी शक्ति"}],
+          "context_rules": [{"if_form_in": ["TAB","CAP","SYP","SUSP","INJ"], "unless_words": ["eye","ophthalmic","ocular","right","left","ear","drops","drop","strength"], "resolve": 0}]},
+  "PRN": {"aliases": ["prn","sos","as needed","as required","when required"], "requires_condition": true,
+          "en": "only when required", "bn": "শুধুমাত্র প্রয়োজন হলে", "hi": "केवल ज़रूरत पड़ने पर"},
+  "STAT":{"aliases": ["stat","immediately"], "en": "immediately", "bn": "এখনই (তৎক্ষণাৎ)", "hi": "तुरंत"}
+ },
+ "qh": {"allowed": [4,6,8,12], "en": "every {n} hours", "bn": "প্রতি {n} ঘণ্টা অন্তর", "hi": "हर {n} घंटे में"},
+ "slots": {
+  "MORNING":   {"en": "in the morning",   "bn": "সকালে",  "hi": "सुबह"},
+  "AFTERNOON": {"en": "in the afternoon", "bn": "দুপুরে", "hi": "दोपहर में"},
+  "NIGHT":     {"en": "at night",         "bn": "রাতে",   "hi": "रात में"}
+ },
+ "timing": {
+  "AC":   {"aliases": ["ac","before food","before meals","before meal"], "en": "before food", "bn": "খাওয়ার আগে", "hi": "खाने से पहले"},
+  "PC":   {"aliases": ["pc","after food","after meals","after meal"], "en": "after food", "bn": "খাওয়ার পরে", "hi": "खाने के बाद"},
+  "WITH": {"aliases": ["with food","with meals"], "en": "with food", "bn": "খাবারের সঙ্গে", "hi": "खाने के साथ"},
+  "EMPTY":{"aliases": ["empty stomach","on empty stomach","on an empty stomach"], "en": "on an empty stomach", "bn": "খালি পেটে", "hi": "खाली पेट"}
+ },
+ "routes": {
+  "PO": {"aliases": ["po","orally","by mouth"], "en": "by mouth", "bn": "মুখে (মুখের মাধ্যমে)", "hi": "मुँह से", "klass": ["oral"]},
+  "IV": {"aliases": ["iv","intravenous","intravenously"], "en": "into a vein (intravenous)", "bn": "শিরার মধ্যে (ইন্ট্রাভেনাস)", "hi": "नस में (इंट्रावेनस)", "klass": ["parenteral"]},
+  "IM": {"aliases": ["im","intramuscular","intramuscularly"], "en": "into a muscle (intramuscular)", "bn": "পেশির মধ্যে (ইন্ট্রামাসকুলার)", "hi": "मांसपेशी में (इंट्रामस्कुलर)", "klass": ["parenteral"]},
+  "SC": {"aliases": ["sc","subcut","subcutaneous","subcutaneously"], "en": "under the skin (subcutaneous)", "bn": "ত্বকের নীচে (সাবকিউটেনিয়াস)", "hi": "त्वचा के नीचे (सबक्यूटेनियस)", "klass": ["parenteral"]},
+  "SL": {"aliases": ["sl","sublingual","sublingually"], "en": "under the tongue (sublingual)", "bn": "জিভের নীচে (সাবলিঙ্গুয়াল)", "hi": "जीभ के नीचे (सबलिंगुअल)", "klass": ["oral"]},
+  "PR": {"aliases": ["pr","rectally"], "en": "through the rectum", "bn": "পায়ুপথে", "hi": "गुदा मार्ग से", "klass": ["oral"]}
+ },
+ "conditions": {
+  "PAIN":     {"aliases": ["pain"], "en": "pain", "bn": "ব্যথা", "hi": "दर्द"},
+  "FEVER":    {"aliases": ["fever"], "en": "fever", "bn": "জ্বর", "hi": "बुखार"},
+  "VOMITING": {"aliases": ["vomiting"], "en": "vomiting", "bn": "বমি", "hi": "उल्टी"},
+  "NAUSEA":   {"aliases": ["nausea"], "en": "nausea", "bn": "বমি বমি ভাব", "hi": "मतली"},
+  "COUGH":    {"aliases": ["cough"], "en": "cough", "bn": "কাশি", "hi": "खांसी"},
+  "HEADACHE": {"aliases": ["headache"], "en": "headache", "bn": "মাথাব্যথা", "hi": "सिरदर्द"},
+  "ITCHING":  {"aliases": ["itching"], "en": "itching", "bn": "চুলকানি", "hi": "खुजली"}
+ },
+ "cond_wrap": {"en": "(for {c})", "bn": "({c} এর জন্য)", "hi": "({c} के लिए)"},
+ "duration_units": {
+  "day":   {"en": ["day","days"],     "bn": "দিন",     "hi": "दिन",     "hi_suffix": " तक"},
+  "week":  {"en": ["week","weeks"],   "bn": "সপ্তাহ",  "hi": "सप्ताह",  "hi_suffix": " तक"},
+  "month": {"en": ["month","months"], "bn": "মাস",     "hi": "महीने",   "hi_suffix": " तक"}
+ },
+ "general": {
+  "NPO": {"aliases": ["npo","nbm","nil by mouth","nothing by mouth"],
+          "full": "nil per os (nothing by mouth)",
+          "en": "Nothing by mouth (no food or drink)", "bn": "মুখ দিয়ে কিছু নয় (কোনো খাবার বা পানীয় নয়)", "hi": "मुँह से कुछ नहीं (कोई खाना या पेय नहीं)"}
+ }
+}

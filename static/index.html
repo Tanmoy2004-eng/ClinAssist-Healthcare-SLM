@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinical Document Assistant (offline)</title>
+<link rel="stylesheet" href="/static/style.css?v=4">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <span class="logo" aria-hidden="true">&#10010;</span>
+  <div><h1>Clinical Document Assistant</h1>
+  <p class="sub">Explains what is already written. Gives no medical advice. Runs fully offline.</p></div>
+  <span class="pill">&#128274; Offline</span>
+</div></header>
+<div id="signoff" class="banner warn" hidden>Bengali and Hindi wording has not yet been signed off by a native-speaker clinician. Treat it as a draft.</div>
+
+<main>
+  <section class="input" aria-labelledby="in-h">
+    <h2 id="in-h">Prescription or discharge text</h2>
+    <label for="text" class="sr">Instructions</label>
+    <textarea id="text" rows="7" spellcheck="false" placeholder="Tab X 500 mg BD for 5 days&#10;Syp Q 5 ml TDS after food x 3 days"></textarea>
+    <div class="row">
+      <button id="go" class="primary">Explain</button>
+      <label class="file" for="file" tabindex="0">&#128206; Upload .txt / .docx / .pdf / image <input id="file" type="file" accept=".txt,.docx,.pdf,.png,.jpg,.jpeg,.bmp,.tif,.tiff,.webp,image/*"></label>
+      <button id="print" type="button">Print / save as PDF</button>
+      <button id="clear" type="button">Clear</button>
+    </div>
+    <label for="recognition">Document recognition: </label><select id="recognition"><option value="printed">Printed / digital text</option><option value="handwritten">Handwritten English (TrOCR)</option></select>
+    <p id="fname" class="meta" hidden></p>
+    <div id="pages" hidden></div>
+    <p id="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="out" aria-live="polite"></section>
+  <p id="disc" class="disclaimer"></p>
+
+  <p><a href="/review" target="_blank" rel="noopener">Open reviewer dashboard</a></p>
+</main>
+<script src="/static/app.js?v=6"></script>
+</body>
+</html>
